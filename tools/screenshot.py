@@ -31,6 +31,12 @@ def main():
     win.resize(1420, 880)
     win.show()
 
+    # Screenshots go into the repo: make sure no local path from a previous
+    # session (settings.json) ends up visible in the output-directory field.
+    win.same_dir.setChecked(True)
+    win.out_edit.clear()
+    win.suffix_edit.setText("_trimmed")
+
     samples = os.path.join(ROOT, "tests", "_samples")
     names = ("m239.jpg", "pillar.jpg", "uhd.jpg", "full.jpg", "png_bar.png")
     win.add_paths([os.path.join(samples, n) for n in names

@@ -115,15 +115,18 @@ exe 文件名带 v2 是因为资源管理器会按文件名缓存 exe 图标，�
 
 ## 开发
 
+需要 Python 3.10+。下面的 `python` 换成你自己环境里的解释器即可（或用 `PYTHON` 环境变量指定）。
+
 ```bat
-rem 装依赖（用 D 盘的 py312 环境）
-D:\Programs\miniconda3\envs\py312\python.exe -m pip install -r requirements.txt
+rem 装依赖
+python -m pip install -r requirements.txt
 
 rem 跑起来
 run.bat
 
 rem 跑测试
-D:\Programs\miniconda3\envs\py312\python.exe tests\smoke_test.py
+python tests\smoke_test.py
+python tests\ui_flow_test.py
 
 rem 重新打包 -> dist\MovieTrim_v2\MovieTrim_v2.exe
 build.bat
