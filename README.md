@@ -139,6 +139,10 @@ dist\MovieTrim_v2\MovieTrim_v2.exe --selftest
 type dist\MovieTrim_v2\selftest.txt
 ```
 
+## 许可证
+
+本项目采用 [MIT License](LICENSE)。
+
 ## 第三方许可
 
 `app/vendor/jpegtran/` 内为 libjpeg-turbo 3.2.1 的 Windows 构建，
