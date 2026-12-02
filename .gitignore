@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# PyInstaller 产物
+build/
+dist/
+
+# 交付压缩包
+*.zip
+
+# 运行期生成
+settings.json
+selftest.txt
+selftest_ui.png
+
+# 测试临时目录与输出
+tests/_*/
+tests/*_trimmed.*
+
+# 随手丢进 tests 的素材图不纳入版本库，只保留文档用的截图
+tests/*.png
+!tests/ui_main.png
+!tests/ui_result.png
+!tests/icon_preview.png
